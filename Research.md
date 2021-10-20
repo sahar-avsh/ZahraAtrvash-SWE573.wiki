@@ -7,7 +7,13 @@
 
 * To start working with git, first thing to do is to initiate an empty git [repository](https://docs.github.com/en/get-started/quickstart/create-a-repo), by doing so a git directory would be created.
 
+`git init [repository name]` To add a new file.
+
 * In order to add any content to the repository, there are 2 commands to help, ADD and Commit.
+
+`git add [file] ` To add file to your repository.
+
+`git commit -a  ` To commit the file that had been added with git add command.
 
 * When you push add, this button add your file to your desired repository(Writes it to the repository)
 
