@@ -5,7 +5,7 @@
 
 * Git has been developed by Kernal developers, probably it is a reason why it looks complicated as Kernal developers love complexity.
 
-* To start working with git, first thing to do is to initiate an empty git repository, by doing so we have created a git directory.
+* To start working with git, first thing to do is to initiate an empty git [repository](https://docs.github.com/en/get-started/quickstart/create-a-repo), by doing so we have created a git directory.
 
 * When you want to add anything to our repository, there are 2 commands to help, ADD and Commit.
 
