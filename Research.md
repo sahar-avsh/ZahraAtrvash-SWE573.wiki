@@ -1,7 +1,8 @@
-# Welcome to the Zahra-Atrvash wiki!
-## At this page I am documenting my findings around **github** and **Wikidata**.
+
 
 ### Github
+**GitHub** is an open source platform which is build for an easy share of codes and projects. Github allows _real-time collaboration_ to developers in an organized way, as well as letting them making separate changes to the project simultaneously.
+
 * Git has been developed by Kernal developers, probably it is a reason why it looks complicated as Kernal developers love complexity.
 
 * To start working with git, first thing to do is to initiate an empty git repository, by doing so we have created a git directory.
