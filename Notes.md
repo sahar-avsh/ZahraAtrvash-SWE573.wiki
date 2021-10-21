@@ -1,4 +1,3 @@
-# This notes had been taken for keeping the important tips of each class
 
 ### 19/10/2021
 
