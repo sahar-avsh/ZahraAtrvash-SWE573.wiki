@@ -78,6 +78,10 @@
 
 * There is a page called [create a new item](https://www.wikidata.org/wiki/Wikidata:List_of_properties), where users can add a new data to the community. It can get created with the name of object or being, which users wants to give data about. After adding the name, user should add labels, descriptions and some aliases.
 
+* Wikidata offers a service called [Nearby](https://www.wikidata.org/wiki/Special:Nearby), which people can use to read interesting Wikidata articles about their neighborhood. 
+
+* Wikidata also offers [Weekly newsletter](https://www.wikidata.org/wiki/Wikidata:Status_updates) about the Wikidata world.
+
 * Users should back-up their claim about their added data with valid references.
 
 * There is a page called [Recent pages](https://www.wikidata.org/wiki/Special:RecentChanges?hidebots=1&hidecategorization=1&limit=50&days=7&urlversion=2), where users can see a live show of all the edition or addition happening to the community.
@@ -105,6 +109,8 @@
 * Whenever users want to create a new property on Wikipedia, first they can check if it already exists through [Property Proposal page](https://www.wikidata.org/wiki/Wikidata:Property_proposal).
 
 * Users can find all the properties of the Wikipedia, inside Wikidata:[List of properties page](https://www.wikidata.org/wiki/Wikidata:List_of_properties). 
+
+* Wikidata is equipped with some interesting [tools](https://www.wikidata.org/wiki/Wikidata:Tools), which helps contributor work faster and more easily.
 
 
 
