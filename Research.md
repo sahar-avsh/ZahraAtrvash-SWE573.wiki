@@ -76,6 +76,12 @@
 
 * Wikidata works through collaboration of volunteers, who gather data, translate documentation or fix software bugs.
 
+* There is a page called [create a new item](https://www.wikidata.org/wiki/Wikidata:List_of_properties), where users can add a new data to the community. It can get created with the name of object or being, which users wants to give data about. After adding the name, user should add labels, descriptions and some aliases.
+
+* Users should back-up their claim about their added data with valid references.
+
+* There is a page called [Recent pages](https://www.wikidata.org/wiki/Special:RecentChanges?hidebots=1&hidecategorization=1&limit=50&days=7&urlversion=2), where users can see a live show of all the edition or addition happening to the community.
+
 * If users desire to work with Wikidata they can find open tasks through [Contribute](https://www.wikidata.org/wiki/Wikidata:Contribute) page.
 
 * Wikidata offers users a [discussion](https://www.wikidata.org/wiki/Wikidata:Project_chat) platform, where users can talk about the specific project or any thing related.
@@ -97,6 +103,9 @@
 * Wikidata is equipped with AI, which you can use by pushing [Bot request](https://www.wikidata.org/wiki/Wikidata:Bots). Bot can analyze your edit request and make a quicker change without human intervention.
 
 * Whenever users want to create a new property on Wikipedia, first they can check if it already exists through [Property Proposal page](https://www.wikidata.org/wiki/Wikidata:Property_proposal).
+
+* Users can find all the properties of the Wikipedia, inside Wikidata:[List of properties page](https://www.wikidata.org/wiki/Wikidata:List_of_properties). 
+
 
 
 
