@@ -74,9 +74,9 @@
 ### Wikidata
 [**Wikidata**](https://www.wikidata.org/wiki/Wikidata:Main_Page) is a free platform that works as data storage and supporter for its so called sisters such as Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others. 
 
-* Wikidata works through collaboration of volunteers, who gather data, translate documentation or fix software bugs.
+* Wikidata works through collaboration of volunteers, who gather data, translate documentations or fix software bugs.
 
-* There is a page called [create a new item](https://www.wikidata.org/wiki/Wikidata:List_of_properties), where users can add a new data to the community. It can get created with the name of object or being, which users wants to give data about. After adding the name, user should add labels, descriptions and some aliases.
+* There is a page called [create a new item](https://www.wikidata.org/wiki/Wikidata:List_of_properties), users can add a new data to the community. This process starts by users adding name of object or being, which they want to give data about. After adding the name, user should add labels, descriptions and some aliases.
 
 * Wikidata offers a service called [Nearby](https://www.wikidata.org/wiki/Special:Nearby), which people can use to read interesting Wikidata articles about their neighborhood. 
 
