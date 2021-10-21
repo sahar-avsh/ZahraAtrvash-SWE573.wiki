@@ -72,31 +72,31 @@
 
 
 ### Wikidata
-* Wikidata is a free platform that offers support for Wikipedia.
+[**Wikidata**](https://www.wikidata.org/wiki/Wikidata:Main_Page) is a free platform that works as data storage and supporter for its so called sisters such as Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others. 
 
 * Wikidata works through collaboration of volunteers, who gather data, translate documentation or fix software bugs.
 
-* If users desire to work with Wikidata they can find open tasks through Contribute page.
+* If users desire to work with Wikidata they can find open tasks through [Contribute](https://www.wikidata.org/wiki/Wikidata:Contribute) page.
 
-* Wikidata offers users a discussion platform, where users can talk about the specific project or any thing related.
+* Wikidata offers users a [discussion](https://www.wikidata.org/wiki/Wikidata:Project_chat) platform, where users can talk about the specific project or any thing related.
 
-* On FAQ part, users can find frequently asked question in 201 languages.
+* On FAQ part, users can find [frequently asked questions](https://www.wikidata.org/wiki/Help:FAQ) in 201 languages.
 
-* There is a part called Requests for deletions, where users can report any page that they think are against the wikipedia community.
+* There is a part called [Requests for deletions](https://www.wikidata.org/wiki/Wikidata:Requests_for_deletions), where users can report any page that they think are against the wikipedia community.
 
-* There is another part called Merge, where users can merge two or more pages if they think they are offering the same content.
+* There is another part called [Merge](https://www.wikidata.org/wiki/Help:Merge), where users can merge two or more pages if they think they are offering the same content.
 
-* And a part for reporting technical issues.
+* And a part for [reporting technical issues](https://www.wikidata.org/wiki/Wikidata:Report_a_technical_problem).
 
 * Whenever users want to start discussing around a topic they can start it over a specific procedure(they need to request it first).
 
-* Users can even request a query, for sending their question to a specific person.
+* Users can even request a [query](https://www.wikidata.org/wiki/Wikidata:Request_a_query), for sending their question to a specific person.
 
-* There is a page called interwiki conflicts, which users can use in case they want some help from other users. For example when there are two pages similar to each other or when selected language translates the content differently.
+* There is a page called [interwiki conflicts](https://www.wikidata.org/wiki/Wikidata:Interwiki_conflicts), which users can use in case they want some help from other users. For example when there are two pages similar to each other or when selected language translates the content differently.
 
-* Wikidata is equipped with AI, which you can use by pushing Bot request. Bot can analyze your edit request and make a quicker change without human intervention.
+* Wikidata is equipped with AI, which you can use by pushing [Bot request](https://www.wikidata.org/wiki/Wikidata:Bots). Bot can analyze your edit request and make a quicker change without human intervention.
 
-* Whenever users want to create a new property on Wikipedia, first they can check if it already exists through Property Proposal page.
+* Whenever users want to create a new property on Wikipedia, first they can check if it already exists through [Property Proposal page](https://www.wikidata.org/wiki/Wikidata:Property_proposal).
 
 
 
