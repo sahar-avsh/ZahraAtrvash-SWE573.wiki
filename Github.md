@@ -1,6 +1,6 @@
 
 
-### Github
+
 [**GitHub**](https://docs.github.com/en) is an open source platform which is build for an easy share of codes and projects. Github allows _real-time collaboration_ to developers in an organized way, as well as letting them making separate changes to the project simultaneously.
 
 * Git has been developed by Kernal developers, probably it is a reason why it looks complicated as Kernal developers love complexity.
