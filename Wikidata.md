@@ -1,4 +1,4 @@
-### Wikidata
+
 [**Wikidata**](https://www.wikidata.org/wiki/Wikidata:Main_Page) is a free platform that works as data storage and supporter for its so called sisters such as Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others. 
 
 * Wikidata works through collaboration of volunteers, who gather data, translate documentations or fix software bugs.
