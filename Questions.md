@@ -1,4 +1,4 @@
-## Here you can find the questions raised for the Time currency project.
+Here you can find the questions raised for the Time currency project.
 
 1. If someone decides to leave the community can they turn their credits to cash?
 
