@@ -6,7 +6,7 @@
 * [Notes](https://github.com/sahar-avsh/Zahra-Atrvash/wiki/Notes)
 
 ##### Time currency project contains:
-* [Requirements](https://github.com/sahar-avsh/Zahra-Atrvash/wiki/Notes)
+* [Requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Requirements)
 * [Questions](https://github.com/sahar-avsh/Zahra-Atrvash/wiki/Notes)
 * [Scenarios](https://github.com/sahar-avsh/Zahra-Atrvash/wiki/Notes)
 
