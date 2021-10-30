@@ -1,5 +1,5 @@
 ##### Research section contains:
-* [Git](https://github.com/sahar-avsh/Zahra-Atrvash/wiki/Research)
+* [Git](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Git)
 * [Wikidata](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Wikidata)
 
 ##### Notes section contains notes of classes on these date:
