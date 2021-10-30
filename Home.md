@@ -2,7 +2,7 @@
 
 
 ## Research
-You can find some useful information about **Git** on [Git](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Git) page.
+You can find some useful information about **Github** on [Git](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Git) page.
 
 You can find some useful information about **Wikidata** on [Wikidata](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Wikidata) page.
 
