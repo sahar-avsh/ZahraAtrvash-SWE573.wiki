@@ -8,7 +8,7 @@ You can find some useful tips from each class of SWE573 on [Notes](https://githu
 
 You can find the requirements of Time currency project on [Requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Requirements) page.
 
-You can find the questions about Time currency project on [Questions](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/projects) page.
+You can find the questions about Time currency project on [Questions](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Questions) page.
 
 You can find the possible scenarios of Time currency project on [Scenarios](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/projects) page.
 
