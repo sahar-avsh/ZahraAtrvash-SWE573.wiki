@@ -2,6 +2,8 @@ Here you can find the questions raised for the Time currency project.
 
 
 
+***
+
 1. If someone decides to leave the community can they turn their credits to cash?
 
 1. Can users transfer credit to their friends or pay with their own credit for them? in case there is an activity that they really wanna join with their friends but they had ran short on credit.
