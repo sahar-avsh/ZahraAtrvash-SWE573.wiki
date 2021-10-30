@@ -1,16 +1,16 @@
 Here you can find the requirements for Time currency project. They have been documented into related categories. At the bottom of page you can see unapproved requirements as well.
 
-## Registeration
+### Registeration
 1. Guests shall be able to sign up by providing a valid email address, username and password.
 
-## Profile
+### Profile
 1. Guests shall be able to optionally add a short bio, their location, profile picture and general declarations of what they are good at, what they are interested to offer, as well as what they are willing to learn, to their profile page.
 
-## Guest condition
+### Guest condition
 1. Guests shall be able to see some offering of the system but not every private details.
 1. Guests shall be able to see recent offerings and taken offers.
 
-## Service exchange
+###  Service exchange
 1. Users shall not be able to sell any products.
 1. Users shall not be able to offer any service against the general morality.
 1. Users shall not be able to offer any illegal services.
@@ -34,12 +34,12 @@ Here you can find the requirements for Time currency project. They have been doc
 1. Users shall not be able to request for joining an offered service in case they do not have enough credit.
 1. Users shall be able to only offer up to 10 services before they join other peoples’ services.
 
-## Events
+###  Events
 1. Users shall be able to create events with time, location, duration and optionally number of people allowed.
 1. Users shall not get any punishments for not showing up to the events.
 1. Event organizer shall be able to set a refundable deposit for the event.
 
-## Administration
+###  Administration
 1. Admin shall get a notice in order to decide on wether removing a special service if certain amount of people have flagged this illegal.
 1. Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.
 1. Admin shall be able to reset the users’s credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer.
@@ -52,11 +52,11 @@ Here you can find the requirements for Time currency project. They have been doc
 1. Admins shall have access to all the services in order to modify them.
 1. Admins shall be able to see all the conflicts as well as private details of each user.
 
-## New comers policy
+###  New comers policy
 1. Users shall get a good reputation representative such as ‘mentor badge’ for their profile in case they interact with new comers more often, such as offering their services to new comers and taking services from them.
 1. System shall not have any approval pending process which means everyone can join the community.
 
-## Timeline
+###  Timeline
 1. Users shall be able to see upcoming and past events.
 1. Users shall be able to see attendees of upcoming and past events.
 1. Users shall be able to see the services offered by their following friends.
