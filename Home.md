@@ -12,7 +12,7 @@ You can find some **useful tips** from each class of SWE573 on [Notes](https://g
 ## Time currency project
 
 **Requirements:**
- * [Preliminary requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Requirements)
+ * [Preliminary requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Preliminary-Requirements)
 
 * [Elicitation questions](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Questions)
 
