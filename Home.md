@@ -18,4 +18,5 @@ You can find some **useful tips** from each class of SWE573 on [Notes](https://g
 
 *  [User scenarios](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Scenarios)
 
+*  [Final requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Final-requirements)
 
