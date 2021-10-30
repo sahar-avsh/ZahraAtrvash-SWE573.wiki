@@ -68,7 +68,8 @@ Here you can find the requirements for Time currency project. They have been doc
 1. Users shall be able to do add the services they need to the system in case no one is offering it, this way other users can get triggered and offer these services.
 
 ## Unapproved requirements
-1. 
+
+1. There shall be a touring video for new comers with no idea about the community. This video can show happy people enjoying their paint party or learning math in friendly environments. then it goes to their events where happy people are dancing near the beach or running after one another with water gun. while showing this videos there should be a caption explaining the community rules.
 
 
 
