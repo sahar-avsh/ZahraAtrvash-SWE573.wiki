@@ -10,6 +10,6 @@ You can find the requirements of Time currency project on [Requirements](https:/
 
 You can find the questions about Time currency project on [Questions](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Questions) page.
 
-You can find the possible scenarios of Time currency project on [Scenarios](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/projects) page.
+You can find the possible scenarios of Time currency project on [Scenarios](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Scenarios) page.
 
 
