@@ -1,0 +1,69 @@
+
+[**GitHub**](https://docs.github.com/en) is an open source platform which is build for an easy share of codes and projects. Github allows _real-time collaboration_ to developers in an organized way, as well as letting them making separate changes to the project simultaneously.
+
+* Git has been developed by Kernal developers, probably it is a reason why it looks complicated as Kernal developers love complexity.
+
+* To start working with git, first thing to do is to initiate an empty git [repository](https://docs.github.com/en/get-started/quickstart/create-a-repo), by doing so a git directory would be created.
+
+  `git init [repository name]` 
+
+* In order to add any content to the repository, there are 2 commands to help, ADD and Commit.
+
+  `git add [file] ` To add file to your repository.
+
+  `git commit -a  ` To commit the file that had been added with git add command.
+
+
+* By committing, git create an object, with a special ID, while putting labels on it.
+
+* If user wants to make any change to the file she/he needs to add and commit again.
+
+* Cloning is about obtain a repository from an existing URL.
+
+  `git clone [url] `
+
+* Branching in git is about an ability to transfer an instance of file to another repository.
+
+  `git branch [branch name] ` To create a branch.
+  
+  `git branch` To list all the existed branches in repository.
+
+  `git branch -d [branch name] ` To delete the mentioned branch.
+
+* Checksum is when you get all your data and store them into a string. When even a smallest change happens to your data the checksum changes, so in order to find out if you have a same data or not you just need to compare checksums with each other. Id is actually a checksum.
+
+* Every Id and every commit are unique.
+
+* Merge is about merging all the new features and changes of specific branch to the main file.
+
+  `git merge [branch name] `
+
+* Rebase is  about merging couple of commits into one, in order to help you with getting the repository history. So when we rebase we merge all the history of 2 branches into a one.
+
+  `git rebase`
+
+* By cloning we create a copy of our desired repository. User can clone a repository with its url link.
+  
+  `git clone https://github.com/libgit2/libgit3`
+
+* Directed acyclic graph has meaning of graph being only nodes and lines, directed means that all the lines should have directions and acyclic means that there is no cycle, so nodes dont get back to themselves at the end(no loop).
+
+* Pull has been combined of a fetch and a merge. Pull gets the new changes from your repository and merges them with the main one.
+
+  `git pull [Repository Link] `
+
+* Push command sends the committed changes of main branch to the remote repository.
+
+  `git push [variable name] master `
+
+* Checkout command is used to switch from one branch to another.
+
+  `git checkout [branch name] `
+
+* Tags can only point to one object and once they are created they can not be changed.
+
+  `git tag [commitID] `
+
+* Git never deletes anything. Unless it is detached or 2 weeks had been passed.
+
+* Any move we make inside our repository becomes stored somewhere. You can find them all through reflog.
