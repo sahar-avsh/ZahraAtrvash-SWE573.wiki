@@ -73,5 +73,7 @@
 
 * Try to group your requirements and questions Into related categories.
 
+* Issues, when completed should point to where the work is. For example, "Requirements is done" is not helpful. Where are the requirements?
+
 
 
