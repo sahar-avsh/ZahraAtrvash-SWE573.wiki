@@ -59,7 +59,7 @@
 
 * Think about what if a person givers service to 20 people would she gain 20 credits for 1 hours serve? Doesn’t seem fair
 
-### 19/10/2021 Time currency project related
+### 26/10/2021 Time currency project related
 
 * Whenever we have a list of documentations, it is a better practice to add numbers to each part instead of bullets. As this way coworkers can refer to each document in a more specific way.
 
