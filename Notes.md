@@ -59,4 +59,21 @@
 
 * Think about what if a person givers service to 20 people would she gain 20 credits for 1 hours serve? Doesn’t seem fair
 
+### 19/10/2021 Time currency project related
+
+* Whenever we have a list of documentations, for example of list of all the requirements, it is better to add numbers to each requirement instead of bullets. As this way coworkers can refer to each document in a more specific way.
+
+* In order to add numbers to each line, we only have to add 1.
+
+* Add this requirements about the guest users, they shouldn’t be able to see the actual users identity, or location of events or any other personal matters.
+
+* For requirements part do not add any technical requirements such as user interface.
+
+* Requirements need to hold an act, for example instead of account should hold email.. you shall say: guests shall be able to create a profile by adding their email.
+
+* It is better if we first start with the basic questions and requirements and build up our understanding based on on them.
+
+* Try to group your requirements and questions Into related categories
+
+
 
