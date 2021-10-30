@@ -33,9 +33,9 @@ Here you can find the requirements for Time currency project. They have been doc
 1. Users shall be able to see each person’s and each activity’s reviews and rates.
 1. Service offerer shall be able to select her/his attendees from all the candidates that are interested in her/his offered service. 
 1. Service offerer shall be able to set a deadline for requesting to join her/his offered activity.
-1. Service offerer shall be able to receive the promised credits only after the activity when she/he claims that service had been successfully offered on the promised conditions and service taker approves that service had been successfully received.
+1. Service offerer shall be able to receive the promised credits only after the activity, when she/he claims that service had been successfully offered on the promised conditions and service taker approves that service had been successfully received.
 1. Users shall not be able to request for joining an offered service in case they do not have enough credit.
-1. Users shall be able to only offer up to 10 services before they join other peoples’ services.
+1. Users shall be able to only offer up to 10 services before they join other peoples’services.
 
 ###  Events
 1. Users shall be able to create events with time, location, duration and optionally number of people allowed.
@@ -43,12 +43,11 @@ Here you can find the requirements for Time currency project. They have been doc
 1. Event organizer shall be able to set a refundable deposit for the event.
 
 ###  Administration
-1. Admin shall get a notice in order to decide on wether removing a special service if certain amount of people have flagged this illegal.
+1. Admin shall get a notification, in order to decide on removing a special service, if certain amount of people have flagged it illegal.
 1. Admin shall remove a user from the community, in case offering an illegal service had been repeated by her/him.
-1. Admin shall be able to reset the users’s credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer.
+1. Admin shall be able to reset the users’s credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer or take.
 1. Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his offered activity.
 1. Admin shall be able to send a ‘come to sense’ message to a user who has not shown up to her/his taken activity.
-1. Admin shall be able to reset the users’s credit, in case the user keeps repeating not showing up to an activity which she/he was supposed to offer.
 1. Admins shall be able to manually add a user in case there is a problem with her/his account.
 1. Admins shall be able to manually remove a user.
 1. Admins shall be able to solve the software related problems.
@@ -56,7 +55,7 @@ Here you can find the requirements for Time currency project. They have been doc
 1. Admins shall be able to see all the conflicts as well as private details of each user.
 
 ###  New comers policy
-1. Users shall get a good reputation representative such as ‘mentor badge’ for their profile in case they interact with new comers more often, such as offering their services to new comers and taking services from them.
+1. Users shall get a good reputation such as ‘mentor badge’ for their profile in case they interact with new comers more often, such as offering their services to new comers and taking services from them.
 1. System shall not have any approval pending process which means everyone can join the community.
 
 ###  Timeline
@@ -68,14 +67,14 @@ Here you can find the requirements for Time currency project. They have been doc
 1. Users shall have an option for not sharing their joint activities with others.
 1. Users shall be able to see services offered by new comers.
 1. Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.
-1. Users shall be able to do add the services they need to the system in case no one is offering it, this way other users can get triggered and offer these services.
+1. Users shall be able to do add the services they need, to the platform in case no one is offering it, this way other users can get triggered and offer these services.
 
 ***
 
 
 ## Unapproved requirements
 
-1. There shall be a touring video for new comers with no idea about the community. This video can show happy people enjoying their paint party or learning math in friendly environments. then it goes to their events where happy people are dancing near the beach or running after one another with water gun. while showing this videos there should be a caption explaining the community rules.
+1. There shall be a touring video for new comers with no idea about the community. This video can show happy people are enjoying their paint party or learning math in a friendly environment. then it goes to the events where happy people are dancing near the beach or running after one another with water gun. while showing this videos there should be a caption explaining the community rules.
 
 1. Users shall be able to categorize their interests in their profile, for example: art, sport, science.. after adding them they can make their profile even more customized by getting into categories and selecting specific art activities such as painting or playing piano.
 
