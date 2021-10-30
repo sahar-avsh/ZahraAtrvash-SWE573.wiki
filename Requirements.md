@@ -1,4 +1,4 @@
-Here you can find the requirements for Time currency project. They have been documented into related categories.
+Here you can find the requirements for Time currency project. They have been documented into related categories. At the bottom of page you can see unapproved requirements as well.
 
 ## Registeration
 1. Guests shall be able to sign up by providing a valid email address, username and password.
@@ -66,6 +66,9 @@ Here you can find the requirements for Time currency project. They have been doc
 1. Users shall be able to see services offered by new comers.
 1. Users shall get a ‘Notice me’ badge from the system, in case they had tried to get into multiple activities but no one had selected them so far.
 1. Users shall be able to do add the services they need to the system in case no one is offering it, this way other users can get triggered and offer these services.
+
+## Unapproved requirements
+1. 
 
 
 
