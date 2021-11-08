@@ -75,5 +75,72 @@
 
 * Issues, when completed should point to where the work is. For example, "Requirements is done" is not helpful. Where are the requirements?
 
+### 02/11/2021 Time currency project related
+
+* Your application can be working on both mobile and Web, or only one.
+
+* There will be a set of different requirements when you design for mobile or Web, as for example mobile is limited in charges, battery, attention of people who use mobile app is also limited, interaction is not that much easy on mobile app as well, so you should consider both of them in case of readability and interactivibility.
+
+* The backend should provide an API
+
+* Having an API experiences is part of syllabus
+
+* We are gonna use Docker too
+
+* We are going to use Django and Python or java and spring and for the database part mysql mongoDibi , poysisql but don’t use sql light
+
+* Djangos default comes with sql light so be careful
+
+* Backend is going to be packaged with Docker and deployed
+
+* We are gonna have test cases too such as unit tests, version managements
+
+* For the next week you should finish up your requirements
+
+* You can use java script for the frontend
+
+* Elastic search is not required but it is a good idea to use it
+
+* You can use any technology that you think would improve the architecture
+
+* You can host your application on amazon web services, azure is an option that Bogazici student can get credit and AWS has it for all students
+
+* Never bring information about password and services for the first code
+
+* We should do something about automatic update for different inputs —> so we need to do automative testing, automative population for example you can use faker library of python, or instead of doing interactive registration we can make scripts that populates so for sure test this part during the testing to see if all these functionalities are actually working, for example is my search functionality working and if its working is it able to list all the demanded service, all the testing in software engineering has the same pattern, which can be expected case and the actual case, so when we are testing first I need to set up my environment requirements so that I know what should happen when I click this button.
+
+* Unit testing must be written while you are coding a function or class, and the good thing about them is that every time you are updating the system they automatically get executed
+
+* What to do next week:
+
+* Final version of requirements
+
+* Sequence diagram for the system, such as design to create offers, finding offers, matching offers
+
+* For doing so first thing is to pick the use case, by identifying the core functionality
+* (Identify the use case that you prepare the sequence diagram for)
+
+* Determine which objects are required for successfully execute these uses cases like a class diagram that represents the data that is required for my application
+
+* So something like cost diagram, to say I need these classes, these data, these methods and it means that for example I believe these classes are validate for these applications, how can we be sure? Cause these classes need to satisfy the uses cases.
+
+* So we need to determine the essential objects for our use cases, and put the on our sequence diagram on the top, then the data needs to flow between the objects, how is it possible? Via methods. This process starts by user, using a particular method to send the data
+
+* So then we look at our diagram carefully and say, ok so user send the user id and title and description with these methods, the she creates offer with this methods and sends it tot he offer object,
+
+* So when you look at your offer object you should see that oh the offer object shall have create offer method inside, with the user id, tile and description, then you should go on for the continuous scenarios, the what happens then what happens. For example sometimes we make the requests from the data base, so we need database.
+
+* Then you have to think about the restrictions and errors that may happen, for example when you are creating an offer can anything goes wrong, for example if you had maxed your credits and you can not create an offer.
+
+* You need to show these kinds of restrictions on the diagram to cause it is related to the core functionality.
+
+* So wen need to think about these when I am designing not when we are in the middle of implementations.
+
+* Bear in mind that everything depends on requirements so everything you add to the cost diagram shall be on the requirements as well.
+
+* There is nothing so special
+
+* So fo the next week,:
+* Sequence diagram with only one use case and it uses the objects that you design on your class diagram + final requirements
 
 
