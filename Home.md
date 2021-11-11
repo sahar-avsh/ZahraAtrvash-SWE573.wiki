@@ -20,3 +20,5 @@ You can find some **useful tips** from each class of SWE573 on [Notes](https://g
 
 *  [Final requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Final-requirements)
 
+* [Mockup](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Mockups)
+
