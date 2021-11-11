@@ -3,8 +3,7 @@
 * On the registration page, Name, surname, email and password are mandatory parts to fill out
 * After typing those informations, she clicks on "Register" button
 
-![Registration](./Users/ekingultekin/Desktop/registration.png)
-
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/registration.png" alt="registration" width="1000" height="500"/>
 
 * After registration Alex gets directed to her profile picture
 * There she fills out necessary information about herself such as age, short description and interests
