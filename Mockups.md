@@ -1,0 +1,21 @@
+* Alex opens the time currency web site 
+* First thing she sees is the registration page
+* On the registration page, Name, surname, email and password are mandatory parts to fill out
+* After typing those informations, she clicks on "Register" button
+
+
+
+* After registration Alex gets directed to her profile picture
+* There she fills out necessary information about herself such as age, short description and interests
+* Then she pushes save button to see how her profile looks like 
+
+
+* Here we can see how her profile looks like to her and other users
+* There you can see all her rates and previous from the other users
+* There are informations about her interested areas, age and what are she is good at as well as a short bio
+* There are informations about her education and profession as well that she decided to share with others
+* Whenever a user is inside her/hisself's profile, she/he can see options offering a service, Going to timeline, seeing followings and check credits
+
+
+* Alex clicks on "Offer a service" button and gets directed to service page
+*
