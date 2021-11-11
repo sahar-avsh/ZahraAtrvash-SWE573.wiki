@@ -5,6 +5,7 @@
 
 
 
+
 * After registration Alex gets directed to her profile picture
 * There she fills out necessary information about herself such as age, short description and interests
 * Then she pushes save button to see how her profile looks like 
