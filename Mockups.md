@@ -3,7 +3,7 @@
 * On the registration page, Name, surname, email and password are mandatory parts to fill out
 * After typing those informations, she clicks on "Register" button
 
-![Registration](files/Users/ekingultekin/Desktop/registration.png)
+![Registration](./Users/ekingultekin/Desktop/registration.png)
 
 
 * After registration Alex gets directed to her profile picture
