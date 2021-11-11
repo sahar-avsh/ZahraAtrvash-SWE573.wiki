@@ -9,7 +9,7 @@
 * [Elicitation questions](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Questions)
 * [Scenarios](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Scenarios)
 * [Final requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Final-Requirements)
-* Mockups
+* [Mockups](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Mockups)
 * [Preliminary requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Preliminary-Requirements)
 
 
