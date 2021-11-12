@@ -24,3 +24,5 @@ You can find some **useful tips** from each class of SWE573 on [Notes](https://g
 
 * [Use-case diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/use-case-diagram)
 
+* [Use-case diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/class-diagram)
+
