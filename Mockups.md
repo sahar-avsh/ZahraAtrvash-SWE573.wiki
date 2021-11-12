@@ -58,7 +58,7 @@
 * There she can see activities of her followings
 * besides she can see all the pending requests that had been sent for her services
 
-<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/service-notification.png" alt="registration" width="900" height="500"/>
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/timeline.png" alt="registration" width="900" height="500"/>
 
 
 ***
