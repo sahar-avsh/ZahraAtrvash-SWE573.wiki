@@ -17,6 +17,8 @@
 * There are informations about her education and profession as well that she decided to share with others
 * Whenever a user is inside her/hisself's profile, she/he can see options offering a service, Going to timeline, seeing followings and check credits
 
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/Alex-page.png" alt="registration" width="900" height="500"/>
+
 
 * Alex clicks on "Offer a service" button and gets directed to service page
 *
