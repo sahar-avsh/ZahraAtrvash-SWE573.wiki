@@ -21,4 +21,6 @@
 
 
 * Alex clicks on "Offer a service" button and gets directed to service page
-*
+* Here she fills out all the required details in order to offer a service
+
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/service-offer.png" alt="registration" width="900" height="500"/>
