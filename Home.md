@@ -26,5 +26,5 @@ You can find some **useful tips** from each class of SWE573 on [Notes](https://g
 
 * [Class diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/class-diagram)
 
-* [Sequence diagram](Class diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/sequence-diagram)
+* [Sequence diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/sequence-diagram)
 
