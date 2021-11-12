@@ -48,5 +48,5 @@
 * Informations about how much the service cost and wether or not the user is eligible to take the service (Users cannot offer a service in case they have more than 10 credits)
 * In order to apply for any service users need to accept terms and conditions.
 
-<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/notification-for-service.png" alt="registration" width="900" height="500"/>
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/service-notification.png" alt="registration" width="900" height="500"/>
 
