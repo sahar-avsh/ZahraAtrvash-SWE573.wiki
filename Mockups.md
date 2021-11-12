@@ -3,12 +3,13 @@
 * On the registration page, Name, surname, email and password are mandatory parts to fill out
 * After typing those informations, she clicks on "Register" button
 
-<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/registration.png" alt="registration" width="1000" height="500"/>
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/registration.png" alt="registration" width="900" height="500"/>
 
 * After registration Alex gets directed to her profile picture
 * There she fills out necessary information about herself such as age, short description and interests
 * Then she pushes save button to see how her profile looks like 
 
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/profile.png" alt="registration" width="900" height="500"/>
 
 * Here we can see how her profile looks like to her and other users
 * There you can see all her rates and previous from the other users
