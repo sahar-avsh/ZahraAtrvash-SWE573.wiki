@@ -50,3 +50,17 @@
 
 <img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/service-notification.png" alt="registration" width="900" height="500"/>
 
+
+***
+
+* At the timeline page Alex can see highlighted events
+* as well as seeing services and events that can be interested to Alex based on her interest tags
+* There she can see activities of her followings
+* besides she can see all the pending requests that had been sent for her services
+
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/service-notification.png" alt="registration" width="900" height="500"/>
+
+
+***
+
+
