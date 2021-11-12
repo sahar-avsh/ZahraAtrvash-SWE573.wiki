@@ -22,5 +22,5 @@ You can find some **useful tips** from each class of SWE573 on [Notes](https://g
 
 * [Mockup](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Mockups)
 
-*[Use-case diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/use-case-diagram)
+* [Use-case diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/use-case-diagram)
 
