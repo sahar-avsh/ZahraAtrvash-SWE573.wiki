@@ -10,6 +10,7 @@
 * [Scenarios](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Scenarios)
 * [Final requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Final-Requirements)
 * [Mockups](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Mockups)
+* [Use-case diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/use-case-diagram)
 * [Preliminary requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Preliminary-Requirements)
 
 
