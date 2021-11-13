@@ -1,1 +1,1 @@
-<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/class-diagram.png" alt="registration" width="1200" height="1000"/>
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/class-diagram.png" alt="registration" width="1300" height="1000"/>
