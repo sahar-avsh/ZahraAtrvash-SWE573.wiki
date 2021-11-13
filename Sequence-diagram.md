@@ -2,4 +2,8 @@
 
 
 
-<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/deleteEvent.png" alt="registration" width="1600" height="1000"/>
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/deleteEvent.png" alt="registration" width="1600" height="500"/>
+
+***
+
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/deleteService.png" alt="registration" width="1600" height="500"/>
