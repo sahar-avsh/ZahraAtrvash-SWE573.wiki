@@ -1,1 +1,5 @@
-https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/deleteEvent.png
+
+
+
+
+<img src="https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/deleteEvent.png" alt="registration" width="1600" height="1000"/>
