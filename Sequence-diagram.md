@@ -1,1 +1,1 @@
-1
+https://github.com/sahar-avsh/ZahraAtrvash-SWE573/blob/main/wiki_images/deleteEvent.png
