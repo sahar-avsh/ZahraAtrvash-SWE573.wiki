@@ -6,6 +6,7 @@
 * [Notes](https://github.com/sahar-avsh/Zahra-Atrvash/wiki/Notes)
 
 ##### Time currency project contains:
+* [Preliminary requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Preliminary-Requirements)
 * [Elicitation questions](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Questions)
 * [Scenarios](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Scenarios)
 * [Final requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Final-Requirements)
@@ -13,9 +14,8 @@
 * [Use-case diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/use-case-diagram)
 * [Class diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/class-diagram)
 * [Sequence diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/sequence-diagram)
-* [Preliminary requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Preliminary-Requirements)
-* [Class diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/class-diagram)
-* [Sequence diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/sequence-diagram)
+
+
 
 
 
