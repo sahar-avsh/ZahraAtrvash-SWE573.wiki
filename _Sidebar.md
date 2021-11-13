@@ -14,6 +14,8 @@
 * [Class diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/class-diagram)
 * [Sequence diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/sequence-diagram)
 * [Preliminary requirements](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/Preliminary-Requirements)
+* [Class diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/class-diagram)
+* [Sequence diagram](https://github.com/sahar-avsh/ZahraAtrvash-SWE573/wiki/sequence-diagram)
 
 
 
